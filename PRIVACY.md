@@ -117,5 +117,5 @@ commands. Consult each service's policy before sending sensitive material.
 
 ## Contact
 
-Privacy questions: **info@nosistech.com**. For security vulnerabilities, see
+Privacy questions: **contact@nosistech.com**. For security vulnerabilities, see
 [SECURITY.md](SECURITY.md).

@@ -29,7 +29,7 @@ Do not open a public issue for a security problem. Do not put security data in a
 
 A GitHub account is necessary. Your report stays private. Only the maintainers can read it until we publish an advisory.
 
-If you cannot use GitHub, send an email to `info@nosistech.com`. **This mailbox is best-effort.** We do not monitor it continuously, and a reply can be slow or can fail to arrive. Use GitHub private reporting for all urgent problems.
+If you cannot use GitHub, send an email to `contact@nosistech.com`. **This mailbox is best-effort.** We do not monitor it continuously, and a reply can be slow or can fail to arrive. Use GitHub private reporting for all urgent problems.
 
 We try to send a first reply in 5 business days. A GitHub report gets a reply more quickly than an email.
 

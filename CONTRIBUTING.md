@@ -112,4 +112,4 @@ Leave unobserved results pending; passing code checks do not prove usability.
 ## Reporting security issues
 
 Do **not** open a public issue for a vulnerability. See [SECURITY.md](SECURITY.md) and
-email **info@nosistech.com** - we respond within 5 business days.
+email **contact@nosistech.com** - we respond within 5 business days.

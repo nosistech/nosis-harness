@@ -534,7 +534,7 @@ is not yet verified.
   `pass` receipts into the same `.nosis/receipts.jsonl` that real runs write to. When the
   feature is enabled its receipts are confined to their own directory and can no longer
   reach the canonical ledger.
-- Report vulnerabilities per [SECURITY.md](SECURITY.md) - info@nosistech.com,
+- Report vulnerabilities per [SECURITY.md](SECURITY.md) - contact@nosistech.com,
   5-business-day response SLA.
 
 [Unreleased]: https://github.com/nosistech/nosis-harness/compare/v0.3.0-rc.1...HEAD
